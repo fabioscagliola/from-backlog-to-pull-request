@@ -11,49 +11,11 @@ Building an AI-augmented development lifecycle
 <br />
 <br />
 
-<qr value="https://fabioscagliola.github.io/from-backlog-to-pull-request" />
+<qr value="https://fabioscagliola.com/blog/from-backlog-to-pull-request" />
 
-[https://fabioscagliola.github.io/from-backlog-to-pull-request](https://fabioscagliola.github.io/from-backlog-to-pull-request)
-
-<!--
-
-The slides, including my speaker notes, are available online if you’d like to follow along or revisit them later.
-
--->
-
----
-layout: two-cols-header
----
-
-::left::
-
-# Who am I?
-
-<br />
-
-- Software Architect @ [Zühlke](https://zuhlke.com)
-- Founder @ [The Code Tailors](https://thecodetailors.com)
-- Making music as Nothence
-- Writing weird stories
-
-<br />
-
-<qr value="https://fabioscagliola.com" />
-
-[https://fabioscagliola.com](https://fabioscagliola.com)
-
-::right::
-
-![](/who-am-i.jpg)
+[https://fabioscagliola.com/blog/from-backlog-to-pull-request](https://fabioscagliola.com/blog/from-backlog-to-pull-request)
 
 <!--
-
-Quick introduction. I’m a Software Architect at Zühlke and the founder and Managing Director of The Code Tailors.
-
-In my parallel life, I’ve released four albums and self-published a novel.
-
-My dream is to land a publishing deal one day and become a full-time writer.
-
 -->
 
 ---
@@ -137,10 +99,10 @@ Human-driven AI-augmented SDLC
 
 <div class="flex items-center gap-10">
   <img src="/sally.png" width="120" />
-  <qr value="https://github.com/fabioscagliola/Sally" />
+  <qr value="https://codehub.zuehlke.com/fabio.scagliola/sally" />
 </div>
 
-[https://github.com/fabioscagliola/Sally](https://github.com/fabioscagliola/Sally)
+[https://codehub.zuehlke.com/fabio.scagliola/sally](https://codehub.zuehlke.com/fabio.scagliola/sally)
 
 <!--
 
@@ -392,10 +354,10 @@ Human-driven AI-augmented SDLC
 
 <div class="flex items-center justify-center gap-10">
   <img src="/sally.png" width="120" />
-  <qr value="https://github.com/fabioscagliola/Sally" />
+  <qr value="https://codehub.zuehlke.com/fabio.scagliola/sally" />
 </div>
 
-[https://github.com/fabioscagliola/Sally](https://github.com/fabioscagliola/Sally)
+[https://codehub.zuehlke.com/fabio.scagliola/sally](https://codehub.zuehlke.com/fabio.scagliola/sally)
 
 <!--
 
@@ -737,37 +699,6 @@ Anyway, these are the points I hope you take away from both stories today.
 -->
 
 ---
-layout: two-cols-header
----
-
-# That’s all, folks!
-
-<br />
-
-::left::
-
-<div class="flex flex-col items-center">
-
-  <img src="/moltes-gracies.jpg" class="w-60 h-60 object-cover object-center" />
-
-</div>
-
-::right::
-
-<div class="flex flex-col items-center">
-
-  <br />
-
-  [Read the full story](https://fabioscagliola.com/blog/from-backlog-to-pull-request)
-
-  <qr value="https://fabioscagliola.com/blog/from-backlog-to-pull-request" />
-
-</div>
-
-<!--
--->
-
----
 
 # Further reading
 
@@ -784,4 +715,22 @@ Max Tegmark, [Life 3.0](https://www.penguin.co.uk/books/288272/life-30-by-tegmar
 Dan Hendrycks, [Introduction to AI Safety, Ethics, and Society](https://aisafetybook.com)
 
 Eliezer Yudkowsky and Nate Soares, [If Anyone Builds It, Everyone Dies](https://ifanyonebuildsit.com)
+
+<!--
+-->
+
+---
+layout: section
+---
+
+# Thank you!
+
+<div class="flex flex-col items-center">
+  <qr value="https://fabioscagliola.com/blog/from-backlog-to-pull-request" />
+</div>
+
+[https://fabioscagliola.com/blog/from-backlog-to-pull-request](https://fabioscagliola.com/blog/from-backlog-to-pull-request)
+
+<!--
+-->
 
