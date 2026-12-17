@@ -375,9 +375,9 @@ So, my colleague and I are currently focused on (1) compliance and (2) responsib
 
 - Getting rid of system accounts and shared personal access tokens.
 - Introducing delegated and on-behalf-of identity patterns, currently experimenting with Microsoft Entra Agent ID and agent identity blueprints.
-- Propagating identity attribution beyond the gateways, so that when an agent performs an action on GitLab, Jira, or another system, we can still establish who initiated it and under whose - authority it happened.
+- Propagating identity attribution beyond the gateways, so that when an agent performs an action on GitLab, Jira, or another system, we can still establish who initiated it and under whose authority it happened.
 - Allowing agents to retrieve current information from the web through an AgentCore Web Search Tool instead of simply giving them unrestricted internet access.
-- Sitting in long meetings with the security folks discussing guardrails, prompt filtering, personally identifiable and highly confidential information, and what may or may not end up in - prompts and logs.
+- Sitting in long meetings with the security folks discussing guardrails, prompt filtering, personally identifiable and highly confidential information, and what may or may not end up in prompts and logs.
 - And last but not least, defining how to measure success after rollout.
 
 -->
